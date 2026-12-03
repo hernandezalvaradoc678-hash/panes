@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Productos</title>
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+<body>
+    <h1>PRODUCTOS</h1>
+    <h2><ul>
+        <table border ="1">
+            <tr>
+                <th>Producto</th>
+                <th>Precio</th>
+                <th>Imagen</th>
+            </tr>
+            <tr>
+                <td><label>Concha de Vainilla</label></td>
+                <td><button onclick="agregar('vainilla')">Agregar producto</button></td>
+                <td>$10</td>
+                <td><img src="imagenes/concha de vainilla.jpg" width="200"></td>
+            </tr>
+            <tr>
+                <td>Concha de Chocolate</td>
+                <td><button onclick="agregar('chocolate')">Agregar producto</button></td>
+                 <td>$10</td>
+                <td><img src="imagenes/concha de chocolate.jpg" width="200"></td>
+            </tr>
+            <tr>
+                <td>Dona de Azúcar</td>
+                <td><button onclick="agregar('azucar')">Agregar producto</button></td>
+                <td>$12</td>
+                <td><img src="imagenes/dona de azucar.jpg" width="200"></td>
+            </tr>
+            <tr>
+                <td>Dona de Chocolate</td>
+                <td><button onclick="agregar('dchocolate')">Agregar producto</button></td>
+                <td>$12</td>
+                <td><img src="imagenes/dona de chocolate.jpg" width="200"></td>
+            </tr>
+            <tr>
+                <td>Cuernito con Chocalate</td>
+                <td><button onclick="agregar('cuernito')">Agregar producto</button></td>
+                <td>$12</td>
+                <td><img src="imagenes/cuernito de chocolate.jpg" width="200"></td>
+            </tr>
+            <tr>
+                <td>Bigotes Rellenos de Crema</td>
+                <td><button onclick="agregar('crema')">Agregar producto</button></td>
+                <td>$15</td>
+                <td><img src="imagenes/bigote de crema.jpg" width="200"></td>
+            </tr>
+            <tr>
+                <td>Oreja de Chocolate</td>
+                <td><button onclick="agregar('oreja')">Agregar producto</button></td>
+                <td>$8</td>
+                <td><img src="imagenes/oreja de chocolate.jpg" width="200"></td>
+            </tr>
+            <tr>
+                <td>Canastilla</td>
+                <td><button onclick="agregar('canastilla')">Agregar producto</button></td>
+                <td>$17</td>
+                <td><img src="imagenes/canastilla.jpg" width="200"></td>
+            </tr>
+            <tr>
+                <td>Mantecada</td>
+                <td><button onclick="agregar('mantecada')">Agregar producto</button></td>
+                <td>$8</td>
+                <td><img src="imagenes/mantecada.jpg" width="200"></td>
+            </tr>
+        </table>
+    </ul></h2>
+        <h2>Mi Carrito</h2>
+        <p id="producto1"></p>
+        <p id="producto2"></p>
+        <p id="producto3"></p>
+        <p id="producto4"></p>
+        <p id="producto5"></p>
+        <p id="producto6"></p>
+        <p id="producto7"></p>
+        <p id="producto8"></p>
+        <p id="producto9"></p>
+
+        <h2 id="total"></h2>
+
+        <button onclick="ticket()">Generar tiket</button>
+
+        <script src="script.js.js"></script>
+
+     <h1><a href="index.html.html"> Volver a Inicio...</a></h1>
+</body>
+</html>
